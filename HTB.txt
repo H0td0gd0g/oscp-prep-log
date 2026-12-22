@@ -1,30 +1,30 @@
-Support
-Cerberus
-CCTV
-Irked
-NanoCorp
-Cicada
-Garfield
-TartarSauce
-Cascade
-Jarvis
-Sniper
-SolidState
-SecNotes
-Ghostlink
-Querier
-Sunday
-Nineveh
-Chatterbox
-Arctic
-Mailing
-Jerry
-Overwatch
-DarkZero
-Shibuya
-Certified
-SolarLab
-TheFrizz
-Jeeves
-Heist
-Active
+Support         Easy    Windows
+CCTV            Easy    Linux
+Irked           Easy    Linux
+Cicada          Easy    Windows
+Sunday          Easy    Solaris
+Arctic          Easy    Windows
+Mailing         Easy    Windows
+Jerry           Easy    Windows
+Heist           Easy    Windows
+Active          Easy    Windows
+TartarSauce     Medium  Linux
+Cascade         Medium  Windows
+Jarvis          Medium  Linux
+Sniper          Medium  Windows
+SolidState      Medium  Linux
+SecNotes        Medium  Windows
+Querier         Medium  Windows
+Nineveh         Medium  Linux
+Chatterbox      Medium  Windows
+Overwatch       Medium  Windows
+Certified       Medium  Windows
+SolarLab        Medium  Windows
+TheFrizz        Medium  Windows
+Jeeves          Medium  Windows
+Cerberus        Hard    Windows
+NanoCorp        Hard    Windows
+Garfield        Hard    Windows
+Ghostlink       Hard    Windows
+DarkZero        Hard    Windows
+Shibuya         Hard    Windows
