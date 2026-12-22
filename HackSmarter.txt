@@ -1,6 +1,6 @@
-Messenger (Medium)
-NOC (Medium)
-New Hire (Easy)
-Haystack (Medium)
-Wordplay (Medium)
-Forensics (Medium)
+New Hire        Easy
+Forensics       Medium
+Haystack        Medium
+Messenger       Medium
+NOC             Medium
+Wordplay        Medium
