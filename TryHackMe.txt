@@ -1,0 +1,131 @@
+Linux Fundamentals Part 1        Info
+Linux Fundamentals Part 2        Info
+Linux Fundamentals Part 3        Info
+What is Networking?              Info
+Intro to LAN                     Info
+Packets & Frames                 Info
+OSI Model                        Info
+Extending Your Network           Info
+Windows Fundamentals 1           Info
+Principles of Security           Info
+Careers in Cyber                 Info
+Burp Suite: The Basics           Info
+Burp Suite: Repeater             Info
+AI Security Path Ticketing Event Info
+Offensive Security Intro         Easy
+Defensive Security Intro         Easy
+Metasploit: Introduction         Easy
+Wireshark: The Basics            Easy
+Windows Command Line             Easy
+Search Skills                    Easy
+Cryptography Basics              Easy
+Windows PowerShell               Easy
+Phishing - Merry Clickmas        Easy
+Linux CLI - Shells Bells         Easy
+Advent of Cyber Prep Track       Easy
+DNS in Detail                    Easy
+HTTP in Detail                   Easy
+Wireshark: Packet Operations     Easy
+Networking Concepts              Easy
+Networking Essentials            Easy
+How Websites Work                Easy
+Putting it all together          Easy
+Nmap: The Basics                 Easy
+Tcpdump: The Basics              Easy
+Networking Core Protocols        Easy
+Networking Secure Protocols      Easy
+Hydra                            Easy
+Walking An Application           Easy
+Pentesting Fundamentals          Easy
+Content Discovery                Easy
+Subdomain Enumeration            Easy
+Authentication Bypass            Easy
+IDOR                             Easy
+Security Principles              Easy
+RootMe                           Easy
+Tutorial                         Easy
+Passive Reconnaissance           Easy
+Active Reconnaissance            Easy
+Nmap Basic Port Scans            Easy
+Intermediate Nmap                Easy
+Gobuster: The Basics             Easy
+What the Shell?                  Easy
+Cat Pictures                     Easy
+Vulnerabilities 101              Easy
+Vulnerability Capstone           Easy
+Exploit Vulnerabilities          Easy
+Command Injection                Easy
+Net Sec Challenge                Easy
+Dreaming                         Easy
+Library                          Easy
+Upload Vulnerabilities           Easy
+John the Ripper: The Basics      Easy
+Burp Suite: Other Modules        Easy
+Burp Suite: Extensions           Easy
+Pickle Rick                      Easy
+Basic Pentesting                 Easy
+Vulnversity                      Easy
+LazyAdmin                        Easy
+Year of the Rabbit               Easy
+Protocols and Servers            Easy
+Red Team Fundamentals            Easy
+HeartBleed                       Easy
+Common Linux Privesc             Easy
+KoTH Food CTF                    Easy
+Bounty Hacker                    Easy
+kiba                             Easy
+Intro to SSRF                    Easy
+Creative                         Easy
+OWASP Top 10 2025: IAAA Failures Easy
+Skynet                           Easy
+Hacking with PowerShell          Easy
+Atlas                            Easy
+Become a Hacker                  Easy
+Session Management               Easy
+VulnNet: Internal                Easy
+VulnNet: Roasted                 Easy
+Soupedecode 01                   Easy
+Proxy                            Easy
+Introduction to Windows API      Easy
+API Pentesting                   Easy
+Operation Promotion              Easy
+Enumeration                      Easy
+Operation Coldstart              Easy
+Wireshark: Traffic Analysis      Medium
+Splunk Basics - Did you SIEM?    Medium
+Nmap Live Host Discovery         Medium
+Nmap Advanced Port Scans         Medium
+Nmap Post Port Scans             Medium
+File Inclusion                   Medium
+Burp Suite: Intruder             Medium
+0day                             Medium
+Protocols and Servers 2          Medium
+Linux Privilege Escalation       Medium
+Linux PrivEsc                    Medium
+Windows PrivEsc                  Medium
+PowerShell for Pentesters        Medium
+File Inclusion, Path Traversal   Medium
+Attacktive Directory             Medium
+Windows PrivEsc Arena            Medium
+Credentials Harvesting           Medium
+Forward                          Medium
+Interceptor                      Medium
+Dead Drop                        Medium
+Road                             Medium
+Backtrack                        Medium
+Recruit                          Medium
+Domino                           Medium
+Silent Monitor                   Medium
+Regular Expressions              Medium
+AD Certificate Templates         Medium
+Services                         Medium
+Athena                           Medium
+Sequence                         Medium
+Windows Jump                     Medium
+SQL Server Trust                 Medium
+Iron Corp                        Hard
+Fusion Corp                      Hard
+Reset                            Hard
+Operation Endgame                Hard
+Spring                           Hard
+Year of the Pig                  Hard
